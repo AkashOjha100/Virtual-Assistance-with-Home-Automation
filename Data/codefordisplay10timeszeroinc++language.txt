@@ -1,0 +1,48 @@
+Here is a simple C++ program that displays the number 0 ten times:
+
+```cpp
+#include<iostream>
+using namespace std;
+
+int main() {
+    for(int i = 0; i < 10; i++) {
+        cout << 0 << " ";
+    }
+    return 0;
+}
+```
+
+This program uses a `for` loop to iterate 10 times, and inside the loop, it uses `cout` to display the number 0 followed by a space. The output of this program will be:
+
+```
+0 0 0 0 0 0 0 0 0 0
+```
+
+If you want to display each 0 on a new line, you can modify the program as follows:
+
+```cpp
+#include<iostream>
+using namespace std;
+
+int main() {
+    for(int i = 0; i < 10; i++) {
+        cout << 0 << endl;
+    }
+    return 0;
+}
+```
+
+This program will output:
+
+```
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+```

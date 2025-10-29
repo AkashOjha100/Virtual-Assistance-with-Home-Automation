@@ -1,0 +1,26 @@
+[
+    {
+        "role": "user",
+        "content": "aapke owner ke pass yani aakash kumar ojha ke pass abhi kitne rupaye bache hain."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm not aware of your current financial status or the exact amount of money you have. As a chatbot, I don't have access to personal financial information."
+    },
+    {
+        "role": "user",
+        "content": "babu ka kya naam hai?"
+    },
+    {
+        "role": "assistant",
+        "content": "I don't have any information about your father's name."
+    },
+    {
+        "role": "user",
+        "content": "Okay, Bye!"
+    },
+    {
+        "role": "assistant",
+        "content": "Bye!"
+    }
+]
